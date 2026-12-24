@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.pytest-run/
+.pytest-tmp/
+.ruff_cache/
+.env
+data/processed/
+data/evaluation/results/
+*.pyc
+data/raw/*
+!data/raw/168-nd-cp.pdf
